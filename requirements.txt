@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic[email]
+python-dotenv
+customtkinter
+requests
+packaging
+pydantic
+app

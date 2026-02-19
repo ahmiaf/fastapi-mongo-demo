@@ -23,7 +23,7 @@ The easiest way to run the project is using the included PowerShell automation s
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/fastapi-mongo-demo.git
+    git clone https://github.com/ahmiaf/fastapi-mongo-demo.git
     cd fastapi-mongo-demo
     ```
 
